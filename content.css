@@ -20,7 +20,7 @@
   background:
     linear-gradient(145deg, rgba(255, 255, 255, 0.34), transparent 44%),
     linear-gradient(135deg, rgba(15, 95, 68, 0.18), rgba(184, 135, 66, 0.16)),
-    url("assets/hero-wellness.png");
+    url("assets/hero-wellness.jpg");
   background-size: cover;
   background-position: center;
   box-shadow: var(--shadow-md);
