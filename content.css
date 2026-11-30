@@ -1453,3 +1453,150 @@
     width: calc(100% - 32px);
   }
 }
+
+/* ───────────────────────────────────────────────────────────────
+   「함께 보면 좋은 정보」 — 본문 아래 글 링크 블록
+   ★2026-11-30 사장님 「마사지존 자유게시판 본문 하단 링크 구성처럼」
+     마사지존 `.mz-rel` 과 같은 뼈대(제목 → 글자 칸 여러 개 → 맨 아래 지역 칩)를
+     마사지킹 색(초록·금색)으로 옮긴 것이다. 파란색을 그대로 베끼지 않는다.
+   ★칩 줄은 **한 줄을 통째로** 먹는다 → 글자 칸 뒤에 따로 둔다
+     (마사지존이 겪은 「오른쪽이 텅 빈다」를 피한다).
+   ─────────────────────────────────────────────────────────────── */
+.mk-rel {
+  margin: 26px 0 10px;
+  padding: 22px 22px 14px;
+  border: 1.5px solid var(--line);
+  border-radius: 14px;
+  background: var(--panel);
+  box-shadow: 0 1px 3px rgba(17, 26, 23, 0.05);
+}
+
+.mk-rel-head {
+  margin: 0 0 16px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  font-size: 17px;
+  font-weight: 800;
+  line-height: 1.4;
+  letter-spacing: -0.01em;
+}
+
+.mk-rel-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px 26px;
+}
+
+.mk-rel-col {
+  min-width: 0;
+}
+
+.mk-rel-col h3 {
+  margin: 0 0 10px;
+  padding: 0 0 8px;
+  border: 0;
+  border-bottom: 1.5px solid var(--line);
+  background: none;
+  color: var(--green);
+  font-size: 15.5px;
+  font-weight: 800;
+  line-height: 1.4;
+  letter-spacing: -0.01em;
+}
+
+.mk-rel-col ul {
+  display: block;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  list-style: none;
+  box-shadow: none;
+}
+
+.mk-rel-col li {
+  margin: 0 0 3px;
+  padding: 0;
+  color: inherit;
+}
+
+.mk-rel-col li::marker {
+  content: "";
+}
+
+.mk-rel-col a {
+  display: block;
+  padding: 10px 10px;
+  border-radius: 8px;
+  color: var(--ink-soft);
+  font-size: 14.5px;
+  line-height: 1.6;
+  text-decoration: none;
+  word-break: keep-all;
+  transition: background 0.12s, color 0.12s;
+}
+
+.mk-rel-col a:hover,
+.mk-rel-col a:focus-visible {
+  background: var(--paper-2);
+  color: var(--green);
+}
+
+.mk-rel-chips {
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1.5px solid var(--line);
+}
+
+.mk-rel-chips h3 {
+  margin: 0 0 11px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--green);
+  font-size: 15.5px;
+  font-weight: 800;
+  line-height: 1.4;
+}
+
+.mk-rel-chiprow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.mk-rel-chiprow a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 64px;
+  min-height: 44px;
+  padding: 9px 18px;
+  border: 1.5px solid var(--line);
+  border-radius: 999px;
+  color: var(--ink-soft);
+  font-size: 14.5px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.12s, color 0.12s, border-color 0.12s;
+}
+
+.mk-rel-chiprow a:hover,
+.mk-rel-chiprow a:focus-visible {
+  border-color: var(--green);
+  background: var(--paper-2);
+  color: var(--green);
+}
+
+@media (max-width: 720px) {
+  .mk-rel {
+    padding: 18px 16px 12px;
+  }
+
+  .mk-rel-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}
