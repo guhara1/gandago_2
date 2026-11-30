@@ -1392,6 +1392,12 @@
 
   .area-page .content-panel p,
   .area-page .content-panel ul {
+    /* ★2026-11-30 — 진짜 원인은 여기였다.
+       데스크톱 규칙이 문단에 `grid-column: 2` 를 박아 두었는데 모바일에서 그것을 안 풀었다.
+       칸을 `1fr` 하나로 바꿔도 문단이 **둘째 칸을 스스로 만들어** 두 칸이 그대로 남는다
+       (실측 `72px 268px`). 제목은 첫 칸에서 72px 로 눌리고, 문단은 제목과 같은 높이에서
+       시작해 초록 띠 위에 검은 글자로 겹쳤다. ⇒ 문단도 **첫 칸**으로 내린다. */
+    grid-column: 1;
     width: calc(100% - 40px);
     margin-inline: auto;
   }
