@@ -1461,46 +1461,74 @@
      마사지킹 색(초록·금색)으로 옮긴 것이다. 파란색을 그대로 베끼지 않는다.
    ★칩 줄은 **한 줄을 통째로** 먹는다 → 글자 칸 뒤에 따로 둔다
      (마사지존이 겪은 「오른쪽이 텅 빈다」를 피한다).
+
+   ★2026-11-30 둘째 판 — 사장님 「시인성·가독성이 떨어진다」
+     실제로 그려 보고 고친 네 가지:
+     ⒜ 링크가 링크로 안 보였다(색·표식 없는 회색 글자)
+        → 글자를 진한 초록으로 올리고 앞에 금색 「›」 표식을 둔다.
+     ⒝ 흰 바탕에 흰 칸이라 본문과 구분이 안 됐다
+        → 블록 바탕은 연한 초록(--paper-2), 안쪽 칸은 흰색. 두 겹으로 나눈다.
+     ⒞ 줄끼리 구분선이 없어 눈이 흘렀다 → 줄 사이에 가는 선을 넣는다.
+     ⒟ 왼쪽 5줄·오른쪽 6줄이라 아래가 들쭉날쭉했다
+        → 안쪽 칸을 카드로 만들어 격자가 높이를 맞춘다.
    ─────────────────────────────────────────────────────────────── */
 .mk-rel {
-  margin: 26px 0 10px;
-  padding: 22px 22px 14px;
+  margin: 30px 0 12px;
+  padding: 22px 20px;
   border: 1.5px solid var(--line);
-  border-radius: 14px;
-  background: var(--panel);
-  box-shadow: 0 1px 3px rgba(17, 26, 23, 0.05);
+  border-radius: 16px;
+  background: var(--paper-2);
 }
 
 .mk-rel-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
   margin: 0 0 16px;
   padding: 0;
   border: 0;
   background: none;
-  color: var(--ink);
-  font-size: 17px;
+  color: var(--green-dark);
+  font-size: 18px;
   font-weight: 800;
   line-height: 1.4;
   letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+
+/* 제목 앞 금색 막대 — 상호 색으로 블록의 시작을 알린다 */
+.mk-rel-head::before {
+  content: "";
+  flex: 0 0 auto;
+  width: 4px;
+  height: 18px;
+  border-radius: 2px;
+  background: var(--gold);
 }
 
 .mk-rel-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 18px 26px;
+  gap: 14px;
 }
 
+/* ⒟ 카드로 만들면 격자가 두 칸의 높이를 맞춰 아래가 가지런해진다 */
 .mk-rel-col {
   min-width: 0;
+  padding: 16px 16px 8px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--panel);
 }
 
 .mk-rel-col h3 {
-  margin: 0 0 10px;
-  padding: 0 0 8px;
+  margin: 0 0 8px;
+  padding: 0 0 10px;
   border: 0;
-  border-bottom: 1.5px solid var(--line);
+  border-bottom: 2px solid var(--green);
   background: none;
-  color: var(--green);
-  font-size: 15.5px;
+  color: var(--green-dark);
+  font-size: 16px;
   font-weight: 800;
   line-height: 1.4;
   letter-spacing: -0.01em;
@@ -1517,35 +1545,54 @@
 }
 
 .mk-rel-col li {
-  margin: 0 0 3px;
+  margin: 0;
   padding: 0;
+  border-top: 1px solid var(--line);
   color: inherit;
 }
 
-.mk-rel-col li::marker {
-  content: "";
+/* 첫 줄 위에는 선을 겹쳐 긋지 않는다(h3 밑줄이 이미 있다) */
+.mk-rel-col li:first-child {
+  border-top: 0;
 }
 
 .mk-rel-col a {
-  display: block;
-  padding: 10px 10px;
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  min-height: 44px;
+  padding: 11px 6px;
   border-radius: 8px;
-  color: var(--ink-soft);
-  font-size: 14.5px;
-  line-height: 1.6;
+  color: var(--green);
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.5;
   text-decoration: none;
   word-break: keep-all;
-  transition: background 0.12s, color 0.12s;
+  overflow-wrap: anywhere;
+  touch-action: manipulation;
+  transition: background 0.12s ease, color 0.12s ease;
 }
 
-.mk-rel-col a:hover,
-.mk-rel-col a:focus-visible {
+/* ⒜ 링크라는 것이 한눈에 보이게 하는 표식 */
+.mk-rel-col a::before {
+  content: "›";
+  flex: 0 0 auto;
+  color: var(--gold);
+  font-size: 16px;
+  font-weight: 800;
+  line-height: 1.45;
+}
+
+.mk-rel-col a:hover {
   background: var(--paper-2);
-  color: var(--green);
+  color: var(--green-dark);
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 .mk-rel-chips {
-  margin-top: 18px;
+  margin-top: 16px;
   padding-top: 16px;
   border-top: 1.5px solid var(--line);
 }
@@ -1555,8 +1602,8 @@
   padding: 0;
   border: 0;
   background: none;
-  color: var(--green);
-  font-size: 15.5px;
+  color: var(--green-dark);
+  font-size: 16px;
   font-weight: 800;
   line-height: 1.4;
 }
@@ -1564,39 +1611,62 @@
 .mk-rel-chiprow {
   display: flex;
   flex-wrap: wrap;
-  gap: 9px;
+  gap: 10px;
 }
 
 .mk-rel-chiprow a {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-width: 64px;
+  min-width: 72px;
   min-height: 44px;
-  padding: 9px 18px;
-  border: 1.5px solid var(--line);
+  padding: 10px 20px;
+  border: 1.5px solid var(--green);
   border-radius: 999px;
-  color: var(--ink-soft);
-  font-size: 14.5px;
+  background: var(--panel);
+  color: var(--green);
+  font-size: 15px;
   font-weight: 700;
   text-decoration: none;
-  transition: background 0.12s, color 0.12s, border-color 0.12s;
+  touch-action: manipulation;
+  transition: background 0.12s ease, color 0.12s ease;
 }
 
-.mk-rel-chiprow a:hover,
-.mk-rel-chiprow a:focus-visible {
-  border-color: var(--green);
-  background: var(--paper-2);
-  color: var(--green);
+.mk-rel-chiprow a:hover {
+  background: var(--green);
+  color: var(--white);
+}
+
+/* 키보드로 옮겨 다닐 때 어디에 있는지 또렷하게 */
+.mk-rel a:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 2px;
+}
+
+/* 움직임을 줄여 달라고 한 기기에서는 전환을 끈다 */
+@media (prefers-reduced-motion: reduce) {
+  .mk-rel-col a,
+  .mk-rel-chiprow a {
+    transition: none;
+  }
 }
 
 @media (max-width: 720px) {
   .mk-rel {
-    padding: 18px 16px 12px;
+    padding: 18px 14px;
+    border-radius: 14px;
+  }
+
+  .mk-rel-head {
+    font-size: 17px;
   }
 
   .mk-rel-grid {
     grid-template-columns: 1fr;
-    gap: 16px;
+    gap: 12px;
+  }
+
+  .mk-rel-col {
+    padding: 14px 14px 6px;
   }
 }
