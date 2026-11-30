@@ -1473,8 +1473,8 @@
         → 안쪽 칸을 카드로 만들어 격자가 높이를 맞춘다.
    ─────────────────────────────────────────────────────────────── */
 .mk-rel {
-  margin: 30px 0 12px;
-  padding: 22px 20px;
+  margin: 34px 0 14px;
+  padding: 26px 24px;
   border: 1.5px solid var(--line);
   border-radius: 16px;
   background: var(--paper-2);
@@ -1484,7 +1484,7 @@
   display: flex;
   align-items: center;
   gap: 10px;
-  margin: 0 0 16px;
+  margin: 0 0 20px;
   padding: 0;
   border: 0;
   background: none;
@@ -1509,21 +1509,21 @@
 .mk-rel-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 14px;
+  gap: 18px;
 }
 
 /* ⒟ 카드로 만들면 격자가 두 칸의 높이를 맞춰 아래가 가지런해진다 */
 .mk-rel-col {
   min-width: 0;
-  padding: 16px 16px 8px;
+  padding: 20px 20px 10px;
   border: 1px solid var(--line);
   border-radius: 12px;
   background: var(--panel);
 }
 
 .mk-rel-col h3 {
-  margin: 0 0 8px;
-  padding: 0 0 10px;
+  margin: 0 0 12px;
+  padding: 0 0 13px;
   border: 0;
   border-bottom: 2px solid var(--green);
   background: none;
@@ -1559,14 +1559,14 @@
 .mk-rel-col a {
   display: flex;
   align-items: flex-start;
-  gap: 8px;
-  min-height: 44px;
-  padding: 11px 6px;
+  gap: 10px;
+  min-height: 52px;
+  padding: 15px 8px;
   border-radius: 8px;
   color: var(--green);
   font-size: 15px;
   font-weight: 600;
-  line-height: 1.5;
+  line-height: 1.65;
   text-decoration: none;
   word-break: keep-all;
   overflow-wrap: anywhere;
@@ -1592,13 +1592,13 @@
 }
 
 .mk-rel-chips {
-  margin-top: 16px;
-  padding-top: 16px;
+  margin-top: 20px;
+  padding-top: 20px;
   border-top: 1.5px solid var(--line);
 }
 
 .mk-rel-chips h3 {
-  margin: 0 0 11px;
+  margin: 0 0 14px;
   padding: 0;
   border: 0;
   background: none;
@@ -1611,7 +1611,7 @@
 .mk-rel-chiprow {
   display: flex;
   flex-wrap: wrap;
-  gap: 10px;
+  gap: 12px;
 }
 
 .mk-rel-chiprow a {
@@ -1653,7 +1653,7 @@
 
 @media (max-width: 720px) {
   .mk-rel {
-    padding: 18px 14px;
+    padding: 22px 16px;
     border-radius: 14px;
   }
 
@@ -1667,6 +1667,6 @@
   }
 
   .mk-rel-col {
-    padding: 14px 14px 6px;
+    padding: 18px 16px 8px;
   }
 }
