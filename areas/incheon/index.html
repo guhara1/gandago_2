@@ -25,7 +25,67 @@
       <!-- schema 2026-11-29 -->
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://massageking.club/"},{"@type":"ListItem","position":2,"name":"지역별 찾기","item":"https://massageking.club/areas/"},{"@type":"ListItem","position":3,"name":"인천","item":"https://massageking.club/areas/incheon/"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"인천도 출장마사지 예약이 되나요?","acceptedAnswer":{"@type":"Answer","text":"인천은 해안권과 내륙권의 이동 축이 달라 실제 위치와 시간대 확인이 우선입니다."}},{"@type":"Question","name":"예약 전화에서 무엇을 확인하나요?","acceptedAnswer":{"@type":"Answer","text":"인천 출장마사지 가능 지역 안내 상담에서는 먼저 이용 목적을 묻습니다. 단순히 “가능한가요”라는 질문만으로는 안내가 정확하지 않기 때문입니다. 인천 기준이라도 예약 시간, 이동 경로, 현장 출입 조건이 달라지면 도착 가능 시간과 준비사항이 달라질 수 있습니다."}}]}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"HealthAndBeautyBusiness","name":"마사지킹","telephone":"+82-508-202-4743","url":"https://massageking.club/areas/incheon/","image":"https://massageking.club/assets/hero-wellness.jpg","areaServed":{"@type":"AdministrativeArea","name":"인천"}}</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Service",
+   "@id": "https://massageking.club/areas/incheon/#service",
+   "name": "인천 출장마사지",
+   "serviceType": "출장마사지",
+   "provider": {
+    "@id": "https://massageking.club/#business"
+   },
+   "areaServed": {
+    "@type": "AdministrativeArea",
+    "name": "인천",
+    "geo": {
+     "@type": "GeoCoordinates",
+     "latitude": 37.50226,
+     "longitude": 126.61419
+    }
+   },
+   "availableChannel": {
+    "@type": "ServiceChannel",
+    "serviceUrl": "https://massageking.club/areas/incheon/",
+    "servicePhone": {
+     "@type": "ContactPoint",
+     "telephone": "+82-508-202-4743"
+    }
+   },
+   "hoursAvailable": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": [
+     "Monday",
+     "Tuesday",
+     "Wednesday",
+     "Thursday",
+     "Friday",
+     "Saturday",
+     "Sunday"
+    ],
+    "opens": "10:00",
+    "closes": "07:00"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://massageking.club/areas/incheon/#page",
+   "mentions": [
+    {
+     "@type": "SubwayStation",
+     "name": "인천역"
+    },
+    {
+     "@type": "SubwayStation",
+     "name": "월미공원역"
+    }
+   ]
+  }
+ ]
+}
+</script>
   </head>
   <body>
     <header class="site-header" aria-label="상단 메뉴">
@@ -158,6 +218,7 @@
           <div><b>인천 체크</b><span>생활권과 방문 장소 유형을 함께 확인</span></div>
           <div><b>주의 조건</b><span>야간 예약은 이동과 안전 조건을 우선</span></div>
           <div><b>예약 문의</b><span>0508-202-4743</span></div>
+          <div><b>가까운 역</b><span>인천역 2.9km · 월미공원역 3.0km</span></div>
         </div>
       </section>
 

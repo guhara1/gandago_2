@@ -25,7 +25,71 @@
       <!-- schema 2026-11-29 -->
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://massageking.club/"},{"@type":"ListItem","position":2,"name":"지역별 찾기","item":"https://massageking.club/areas/"},{"@type":"ListItem","position":3,"name":"경기","item":"https://massageking.club/areas/gyeonggi/"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"경기도 출장마사지 예약이 되나요?","acceptedAnswer":{"@type":"Answer","text":"경기는 생활권이 넓기 때문에 지역명보다 실제 동선, 예약 시간, 주차 가능 여부가 더 중요합니다."}},{"@type":"Question","name":"예약 전화에서 무엇을 확인하나요?","acceptedAnswer":{"@type":"Answer","text":"경기 출장마사지 가능 지역 안내 상담에서는 먼저 이용 목적을 묻습니다. 단순히 “가능한가요”라는 질문만으로는 안내가 정확하지 않기 때문입니다. 경기 기준이라도 예약 시간, 이동 경로, 현장 출입 조건이 달라지면 도착 가능 시간과 준비사항이 달라질 수 있습니다."}}]}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"HealthAndBeautyBusiness","name":"마사지킹","telephone":"+82-508-202-4743","url":"https://massageking.club/areas/gyeonggi/","image":"https://massageking.club/assets/hero-wellness.jpg","areaServed":{"@type":"AdministrativeArea","name":"경기"}}</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Service",
+   "@id": "https://massageking.club/areas/gyeonggi/#service",
+   "name": "경기 출장마사지",
+   "serviceType": "출장마사지",
+   "provider": {
+    "@id": "https://massageking.club/#business"
+   },
+   "areaServed": {
+    "@type": "AdministrativeArea",
+    "name": "경기",
+    "geo": {
+     "@type": "GeoCoordinates",
+     "latitude": 37.44632,
+     "longitude": 127.0301
+    }
+   },
+   "availableChannel": {
+    "@type": "ServiceChannel",
+    "serviceUrl": "https://massageking.club/areas/gyeonggi/",
+    "servicePhone": {
+     "@type": "ContactPoint",
+     "telephone": "+82-508-202-4743"
+    }
+   },
+   "hoursAvailable": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": [
+     "Monday",
+     "Tuesday",
+     "Wednesday",
+     "Thursday",
+     "Friday",
+     "Saturday",
+     "Sunday"
+    ],
+    "opens": "10:00",
+    "closes": "07:00"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://massageking.club/areas/gyeonggi/#page",
+   "mentions": [
+    {
+     "@type": "SubwayStation",
+     "name": "경마공원역"
+    },
+    {
+     "@type": "SubwayStation",
+     "name": "청계산입구역"
+    },
+    {
+     "@type": "SubwayStation",
+     "name": "대공원역"
+    }
+   ]
+  }
+ ]
+}
+</script>
   </head>
   <body>
     <header class="site-header" aria-label="상단 메뉴">
@@ -158,6 +222,7 @@
           <div><b>경기 체크</b><span>시군명보다 세부 주소 기준으로 상담</span></div>
           <div><b>예약 팁</b><span>희망 시간대를 넓게 제시하면 안내가 정확</span></div>
           <div><b>예약 문의</b><span>0508-202-4743</span></div>
+          <div><b>가까운 역</b><span>경마공원역 2.0km · 청계산입구역 2.2km · 대공원역 2.4km</span></div>
         </div>
       </section>
 
