@@ -6,8 +6,16 @@
     <atom:link href="https://massageking.club/rss.xml" rel="self" type="application/rss+xml" />
     <description>마사지킹의 주요 지역, 서비스, 가격, 안전 기준, 매거진 콘텐츠 업데이트 피드입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Fri, 11 Dec 2026 16:23:01 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 16:37:32 +0900</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title>예약금이나 안전금을 먼저 보내라고 하면</title>
+      <link>https://massageking.club/magazine/%EC%98%88%EC%95%BD%EA%B8%88-%EC%95%88%EC%A0%84%EA%B8%88-%EC%9A%94%EA%B5%AC/</link>
+      <guid isPermaLink="true">https://massageking.club/magazine/%EC%98%88%EC%95%BD%EA%B8%88-%EC%95%88%EC%A0%84%EA%B8%88-%EC%9A%94%EA%B5%AC/</guid>
+      <description>출장마사지 예약에서 예약금·안전금·선입금을 먼저 보내 달라는 요구를 어떻게 봐야 하는지 정리했습니다. 정상적인 안내와 무엇이 다른지, 이미 보냈다면 어떻게 하는지도 함께 적었습니다.</description>
+      <category>요금 안내</category>
+      <pubDate>Mon, 14 Dec 2026 16:37:32 +0900</pubDate>
+    </item>
     <item>
       <title>출장마사지 요금은 왜 달라지나요</title>
       <link>https://massageking.club/magazine/%EC%9A%94%EA%B8%88%EC%9D%B4-%EB%8B%AC%EB%9D%BC%EC%A7%80%EB%8A%94-%EC%A1%B0%EA%B1%B4/</link>
