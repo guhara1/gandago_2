@@ -6,8 +6,16 @@
     <atom:link href="https://massageking.club/rss.xml" rel="self" type="application/rss+xml" />
     <description>마사지킹의 주요 지역, 서비스, 가격, 안전 기준, 매거진 콘텐츠 업데이트 피드입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Wed, 16 Dec 2026 16:30:43 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 16:38:06 +0900</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title>예약을 취소하거나 시간을 바꿀 수 있나요</title>
+      <link>https://massageking.club/magazine/%EC%B7%A8%EC%86%8C%EC%99%80-%EC%8B%9C%EA%B0%84-%EB%B3%80%EA%B2%BD/</link>
+      <guid isPermaLink="true">https://massageking.club/magazine/%EC%B7%A8%EC%86%8C%EC%99%80-%EC%8B%9C%EA%B0%84-%EB%B3%80%EA%B2%BD/</guid>
+      <description>출장마사지 예약을 취소하거나 시간을 바꿀 때 어떻게 하면 되는지 정리했습니다. 언제까지 알려야 하는지, 관리사가 이미 출발한 뒤라면 어떻게 되는지도 함께 적었습니다.</description>
+      <category>예약 안내</category>
+      <pubDate>Fri, 18 Dec 2026 16:38:06 +0900</pubDate>
+    </item>
     <item>
       <title>출장마사지 결제는 언제 어떻게 하나요</title>
       <link>https://massageking.club/magazine/%EA%B2%B0%EC%A0%9C%EB%8A%94-%EC%96%B8%EC%A0%9C-%EC%96%B4%EB%96%BB%EA%B2%8C/</link>
