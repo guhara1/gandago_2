@@ -6,8 +6,16 @@
     <atom:link href="https://massageking.club/rss.xml" rel="self" type="application/rss+xml" />
     <description>마사지킹의 주요 지역, 서비스, 가격, 안전 기준, 매거진 콘텐츠 업데이트 피드입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Fri, 18 Dec 2026 16:38:06 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 16:21:04 +0900</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title>건식과 습식은 무엇이 다른가요</title>
+      <link>https://massageking.club/magazine/%EA%B1%B4%EC%8B%9D-%EC%8A%B5%EC%8B%9D-%EC%B0%A8%EC%9D%B4/</link>
+      <guid isPermaLink="true">https://massageking.club/magazine/%EA%B1%B4%EC%8B%9D-%EC%8A%B5%EC%8B%9D-%EC%B0%A8%EC%9D%B4/</guid>
+      <description>마사지에서 건식과 습식이 무엇을 가리키는지 정리했습니다. 오일 사용 여부에 따라 동작과 준비, 끝난 뒤 정리가 어떻게 달라지는지, 어느 쪽이 어떤 경우에 맞는지를 적었습니다.</description>
+      <category>관리 종류</category>
+      <pubDate>Mon, 21 Dec 2026 16:21:04 +0900</pubDate>
+    </item>
     <item>
       <title>예약을 취소하거나 시간을 바꿀 수 있나요</title>
       <link>https://massageking.club/magazine/%EC%B7%A8%EC%86%8C%EC%99%80-%EC%8B%9C%EA%B0%84-%EB%B3%80%EA%B2%BD/</link>
