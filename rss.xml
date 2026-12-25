@@ -6,8 +6,16 @@
     <atom:link href="https://massageking.club/rss.xml" rel="self" type="application/rss+xml" />
     <description>마사지킹의 주요 지역, 서비스, 가격, 안전 기준, 매거진 콘텐츠 업데이트 피드입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Wed, 23 Dec 2026 16:24:34 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 16:18:13 +0900</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title>아로마와 건식 중 무엇을 고를까요</title>
+      <link>https://massageking.club/magazine/%EC%95%84%EB%A1%9C%EB%A7%88-%EA%B1%B4%EC%8B%9D-%EA%B3%A0%EB%A5%B4%EA%B8%B0/</link>
+      <guid isPermaLink="true">https://massageking.club/magazine/%EC%95%84%EB%A1%9C%EB%A7%88-%EA%B1%B4%EC%8B%9D-%EA%B3%A0%EB%A5%B4%EA%B8%B0/</guid>
+      <description>아로마와 건식 관리를 고르는 기준을 정리했습니다. 몸 상태, 받는 시간대, 끝난 뒤 일정에 따라 어느 쪽이 맞는지와, 두 가지를 번갈아 받는 방법도 함께 적었습니다.</description>
+      <category>관리 종류</category>
+      <pubDate>Fri, 25 Dec 2026 16:18:13 +0900</pubDate>
+    </item>
     <item>
       <title>타이마사지와 홈타이는 같은 것인가요</title>
       <link>https://massageking.club/magazine/%ED%83%80%EC%9D%B4%EB%A7%88%EC%82%AC%EC%A7%80-%ED%99%88%ED%83%80%EC%9D%B4-%EC%B0%A8%EC%9D%B4/</link>
